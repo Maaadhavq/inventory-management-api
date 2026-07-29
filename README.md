@@ -1,11 +1,11 @@
-# Inventory Management API - Week 3
+# Inventory Management API
 
-This is my Week 3 submission for the Inventory Database System. This project demonstrates relational data modeling, SQL fundamentals, and database persistence using PostgreSQL and FastAPI.
+An inventory management REST API demonstrating relational data modeling, SQL fundamentals, and database persistence with PostgreSQL and FastAPI.
 
 ## Project Structure
-- `app/`: Contains the FastAPI application, SQLAlchemy ORM models, Pydantic schemas, and database connection logic.
-- `db/`: Contains the raw SQL scripts required by the rubric (`schema.sql`, `seed.sql`, `queries.sql`).
-- `docs/`: Contains the Mermaid ER Diagram showing the relationships between Categories, Products, and Transactions.
+- `app/`: The FastAPI application, SQLAlchemy ORM models, Pydantic schemas, and database connection logic.
+- `db/`: Raw SQL scripts (`schema.sql`, `seed.sql`, `queries.sql`).
+- `docs/`: A Mermaid ER diagram showing the relationships between Categories, Products, and Transactions.
 
 ## Features
 - **Normalized Database**: 3 tables (Categories, Products, Inventory_Transactions) properly linked with Foreign Keys.
