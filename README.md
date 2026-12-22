@@ -14,7 +14,7 @@ An inventory management REST API demonstrating relational data modeling, SQL fun
 - **ORM Integration**: Built entirely on SQLAlchemy 2.0.
 
 ## How to Run
-1. Install dependencies: `pip install -r requirements.txt`
+1. Install dependencies (Python 3.12, 3.13, or 3.14): `pip install -r requirements.txt`
 2. Configure `.env`: Copy `.env.example` to `.env` and add your PostgreSQL `DATABASE_URL`.
 3. Start the server: `uvicorn app.main:app --reload`
 4. Visit `http://127.0.0.1:8000/docs` to test the API!
